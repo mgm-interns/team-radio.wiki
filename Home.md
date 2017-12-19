@@ -62,7 +62,7 @@ Recommend extensions for VS Code:
 - Babel ES6/ES7
 - Editor Config for VS Code
 - ESLint
-- Prettier - Code formatter
+- Prettier-Standard - JavaScript formatter
 - jsx
 
 Use these file for better code convention.
@@ -87,14 +87,11 @@ trim_trailing_whitespace = false
 `.vscode/setting.json`
 ```
 {
+  ...
   "javascript.validate.enable": false,
-  "prettier.semi": true,
   "prettier.singleQuote": true,
   "prettier.trailingComma": "all",
-  "prettier.useTabs": false,
   "prettier.tabWidth": 2,
-  "prettier.eslintIntegration": true,
-  "editor.formatOnSave": true,
   "eslint.autoFixOnSave": true
 }
 ```
