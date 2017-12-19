@@ -53,19 +53,14 @@ npm run dev:backend
 npm run dev:frontend
 ```
 
-## Document
+## CORS issue
 
-* Development
+This issue only appears in the development environment because the frontend & backend don't run on the same port.
 
-```
-npm run dev
-```
+We can solve this by installing this extension to allow CORS: 
+- Chrome: [Allow-Control-Allow-Origin: *](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en)
 
-* Production
-
-```
-npm start
-```
+After installing this extension, add the server host address to the whitelist. For example: [http://localhost:8080/api/*]()
 
 ## Editor & Code convention
 
