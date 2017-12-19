@@ -1,4 +1,4 @@
-# Welcome to the team-radio wiki!
+# **Welcome to the team-radio wiki!**
 
 ## Installation Guide
 
@@ -8,7 +8,21 @@
 
 * NPM 5+
 
-* PostgreSQL 9.6+
+* MongoDB
+
+### Production
+
+* Clone this project
+
+* Install dependencies
+```
+npm install
+```
+
+* Start the server
+```
+npm start
+```
 
 ### Development
 
@@ -25,10 +39,12 @@ After install dependencies, the environment variables will be generated from env
 
 _Note_: Feel free to change these variables if you want to.
 
-* Start server & packager
+* Start packager
 ```
 npm run dev
 ```
+This script will start the packager for both backend & frontend
+
 * If you just want to work on backend or frontend. There are 2 scripts that will be helpful for you:
 ```
 npm run dev:backend
@@ -36,20 +52,8 @@ npm run dev:backend
 ```
 npm run dev:frontend
 ```
-### Production
 
-* Clone this project
-
-* Install dependencies
-```
-npm install
-```
-
-* Start the server
-```
-npm start
-```
-### Document
+## Document
 
 * Development
 
@@ -96,7 +100,6 @@ trim_trailing_whitespace = false
 `.vscode/setting.json`
 ```
 {
-  ...
   "javascript.validate.enable": false,
   "prettier.singleQuote": true,
   "prettier.trailingComma": "all",
