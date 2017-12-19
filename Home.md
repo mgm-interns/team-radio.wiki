@@ -15,31 +15,40 @@
 * Clone this project
 
 * Install dependencies
-
 ```
 npm install
 ```
 
-* Generate enviroment variable
+* Generate environment variables
 
-```
-cp ./frontend/.env.development ./frontend/.env
-```
+After install dependencies, the environment variables will be generated from env.production by default. You can add `--no-scripts` to skip that. (Example: `npm install --no-scripts`)
 
 _Note_: Feel free to change these variables if you want to.
 
-* Start project
+* Start server & packager
+```
+npm run dev
+```
+* If you just want to work on backend or frontend. There are 2 scripts that will be helpful for you:
+```
+npm run dev:backend
+```
+```
+npm run dev:frontend
+```
+### Production
 
+* Clone this project
+
+* Install dependencies
+```
+npm install
+```
+
+* Start the server
 ```
 npm start
 ```
-
-### Production
-
-```
-// TODO: Update this later!
-```
-
 ### Document
 
 * Development
